@@ -1,4 +1,4 @@
-# The Fridge at Midnight: Wellness Check
+# The Fridge at Midnight: Except the Soup
 
 [![make.fun bounty](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 [![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/emasinves0-commits/fridge-at-midnight-wellness-check/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
@@ -9,7 +9,7 @@ bounty [One Line: The Fridge at Midnight](https://make.fun/bounty/u-gemsen-one-l
 
 The program writes its single line to `/output/entry.txt`:
 
-> At midnight I opened the fridge for the fourth time, not hungry, just doing a wellness check on a grape that has outlasted my last two relationships.
+> At midnight I opened the fridge and every leftover turned its label toward me like a class that had rehearsed being chosen, except the soup, which knew.
 
 ## Run
 
